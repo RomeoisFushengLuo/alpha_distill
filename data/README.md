@@ -1,0 +1,1 @@
+This folder is intended for real market data. To run the pipeline with your own data, please ensure your dataset is a Pandas MultiIndex DataFrame with levels (date, asset_id), containing columns for candidate factors and a Forward_Return column.
